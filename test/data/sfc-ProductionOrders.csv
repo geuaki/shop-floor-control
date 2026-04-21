@@ -1,0 +1,9 @@
+OrderID,Description,Material,MaterialNumber,PlannedQty,ProducedQty,UoM,Status,Priority,StartDate,EndDate,Line_LineID
+ORD-001,Envasado Producto A - Lote 24/01,Zumo de Naranja 1L,MAT-10001,5000,3200,EA,IN_PROGRESS,HIGH,2025-01-10,2025-01-15,L001
+ORD-002,Envasado Producto B - Lote 24/01,Leche Entera 1L,MAT-10002,8000,8000,EA,COMPLETED,MEDIUM,2025-01-08,2025-01-12,L002
+ORD-003,Montaje Componente X,Soporte Metálico Ref.X,MAT-20001,200,0,EA,NEW,LOW,2025-01-20,2025-01-25,L003
+ORD-004,Montaje Componente Y,Carcasa Plástico Ref.Y,MAT-20002,350,120,EA,IN_PROGRESS,HIGH,2025-01-14,2025-01-18,L004
+ORD-005,Paletizado Lote C,Caja Cartón 500g,MAT-10003,12000,0,EA,ON_HOLD,MEDIUM,2025-01-16,2025-01-20,L005
+ORD-006,Envasado Producto C,Yogur Natural 500g,MAT-10004,6000,1500,EA,IN_PROGRESS,MEDIUM,2025-01-13,2025-01-17,L001
+ORD-007,Montaje Subconjunto Z,Eje Transmisión Ref.Z,MAT-20003,100,100,EA,COMPLETED,HIGH,2025-01-05,2025-01-09,L004
+ORD-008,Envasado Especial Navidad,Lote Especial Navidad,MAT-10005,3000,0,EA,NEW,LOW,2025-01-25,2025-01-30,L002

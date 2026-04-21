@@ -1,0 +1,38 @@
+{
+  "name": "shop-floor-control",
+  "version": "1.0.0",
+  "description": "SAP Fiori Elements app for Shop Floor Control — Production Orders, Work Orders and Plant Line KPIs integrated with SAP CAP",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/geuaki/shop-floor-control"
+  },
+  "author": "Ramon Torras",
+  "license": "MIT",
+  "dependencies": {
+    "@cap-js/sqlite": "^2.2.0",
+    "@sap/cds": "^9.8.5",
+    "express": "^4"
+  },
+  "devDependencies": {
+    "@sap/cds-dk": "^7",
+    "@sap/ux-specification": "latest"
+  },
+  "scripts": {
+    "start": "cds-serve",
+    "watch": "cds watch",
+    "build": "cds build"
+  },
+  "cds": {
+    "requires": {
+      "db": {
+        "kind": "sqlite",
+        "credentials": {
+          "database": ":memory:"
+        }
+      }
+    },
+    "features": {
+      "fiori_preview": true
+    }
+  }
+}

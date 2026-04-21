@@ -1,0 +1,18 @@
+OperationID,Order_OrderID,Description,Status,AssignedTo,PlannedHours,ActualHours,Sequence
+OP-001-01,ORD-001,Preparación materias primas,DONE,Carlos García,2.00,2.10,10
+OP-001-02,ORD-001,Configuración línea envasado,DONE,María López,1.50,1.50,20
+OP-001-03,ORD-001,Proceso envasado,IN_PROGRESS,Carlos García,8.00,5.30,30
+OP-001-04,ORD-001,Control de calidad,PENDING,Ana Martínez,2.00,0.00,40
+OP-001-05,ORD-001,Empaquetado y etiquetado,PENDING,Pedro Sánchez,3.00,0.00,50
+OP-002-01,ORD-002,Preparación materias primas,DONE,Laura Pérez,2.00,1.90,10
+OP-002-02,ORD-002,Proceso envasado,DONE,Laura Pérez,10.00,9.80,20
+OP-002-03,ORD-002,Control de calidad,DONE,Ana Martínez,2.00,2.10,30
+OP-002-04,ORD-002,Empaquetado final,DONE,Pedro Sánchez,4.00,3.90,40
+OP-004-01,ORD-004,Recepción componentes,DONE,Javier Torres,1.00,1.00,10
+OP-004-02,ORD-004,Montaje estructura base,IN_PROGRESS,Javier Torres,6.00,3.20,20
+OP-004-03,ORD-004,Ensamblaje piezas,PENDING,Miguel Ruiz,8.00,0.00,30
+OP-004-04,ORD-004,Verificación y pruebas,PENDING,Ana Martínez,3.00,0.00,40
+OP-006-01,ORD-006,Preparación cultivos,DONE,María López,1.50,1.50,10
+OP-006-02,ORD-006,Proceso fermentación,IN_PROGRESS,Carlos García,12.00,3.00,20
+OP-006-03,ORD-006,Envasado yogur,PENDING,Pedro Sánchez,6.00,0.00,30
+OP-006-04,ORD-006,Refrigeración y control,BLOCKED,Ana Martínez,2.00,0.00,40

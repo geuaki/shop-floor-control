@@ -1,0 +1,6 @@
+LineID,LineName,Plant,Status,Efficiency
+L001,Línea Envasado A,Planta Barcelona,ACTIVE,87.50
+L002,Línea Envasado B,Planta Barcelona,ACTIVE,92.10
+L003,Línea Montaje 1,Planta Vic,IDLE,0.00
+L004,Línea Montaje 2,Planta Vic,ACTIVE,74.30
+L005,Línea Paletizado,Planta Barcelona,STOPPED,0.00
